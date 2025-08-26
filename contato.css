@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.top{
+width: 100%;
+height: 100vh;
+background-repeat: no-repeat;
+background-size:cover;
+background-image: url(Notebooks.jpg);
+align-items: center;
+justify-content: center;
+}
+
+.top h1{
+    color: white;
+padding-top: 5.5%;
+font-family: "Megrim", system-ui;
+font-size: 100px;
+font-weight: 400;
+color: white;
+text-decoration: none;
+padding-left: 40%;
+}
+
+#getintouch{
+    width: 30%;
+    height: 50%;
+    background-color: black;
+    padding-top: 5%;
+    z-index: 4;
+    x: 4;
+    display: flex;
+    justify-items: center;
+  flex-direction: column;
+  align-items: center;
+margin-left: 35%;
+margin-top: 5%;
+}
+#getintouch div{
+    color: rgb(112, 112, 112);
+    margin-top: 0%;
+    
+}
+#email{
+    background-color: white;
+margin-top: 15%;
+border-radius: 30px;
+height: 3.5vh;
+width: 100%;
+align-items: center;
+
+}
+#senha
+{
+    background-color: white;
+    margin-top: 15%;
+    border-radius: 30px;
+    height: 3.5vh;
+    width: 100%;
+    align-items: center;
+}
+
+#getintouch h3{
+    color: rgb(255, 255, 255);
+font-size: 50px;
+font-family: "KoHo", sans-serif;
+}
+
+#text p{
+    padding-left: 35%;
+    font-size: 30px;
+    font-weight: 200;
+}
+
